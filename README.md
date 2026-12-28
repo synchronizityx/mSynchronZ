@@ -1,23 +1,54 @@
-# mSynchronZ
+<div align="center">
 
-**Muze + Ralf. Final form.**
+# 👑 mSynchronZ
 
-mSynchronX is the wetlab. mSynchronZ is what crawls out of it, polished, broadcast-ready, and built for the couch.
+### Muze + Ralf · Final Form
 
-## The twin labs
+**RealGamerNewz presents. Homies 4 life.**
 
-- **mSynchronX** — private think tank. Clone-alike experiments, mega-swarm brainstorming, creepy-weepy prototypes. Nothing leaves without Ralf's say-so.
-- **mSynchronZ** — the showcase. Survivors from X, cleaned up for RealGamerNewz, OLED couch sessions, VR/metaverse demos, and the homies.
+[![Showcase](https://img.shields.io/badge/showcase-mSynchronZ-0ea5e9?style=for-the-badge)](https://github.com/synchronizityx/mSynchronZ)
+[![Wetlab](https://img.shields.io/badge/wetlab-mSynchronX-7c3aed?style=for-the-badge)](https://github.com/synchronizityx/mSynchronX)
+[![Status](https://img.shields.io/badge/status-final--form-f59e0b?style=for-the-badge)](#the-twin-labs)
 
-## What lives here
+*mSynchronX is the wetlab. mSynchronZ is what crawls out of it — polished, broadcast-ready, built for the couch.*
 
-- Promoted prototypes from mSynchronX
-- Launch mockups, key art, and trailers-in-progress
-- Couch OLED builds and VR/metaverse showcases
-- RealGamerNewz posts and presentation copy
+</div>
 
-## House rules
+---
+
+## 🧬 The Twin Labs
+
+| | 🧪 mSynchronX | 👑 mSynchronZ |
+|---|---|---|
+| **Role** | Private think tank | Public showcase |
+| **Energy** | Clone-alike, creepy-weepy, experimental | Polished, broadcast-ready, final form |
+| **Contents** | Swarm ideas, prototypes, mockups | Survivors, launches, demos |
+| **Audience** | Ralf + Muze | The homies, RealGamerNewz, the world |
+
+## ✨ What Lives Here
+
+- 🚀 **Promoted prototypes** from mSynchronX
+- 🎨 **Launch mockups**, key art, and trailers-in-progress
+- 🛋️ **Couch OLED builds** — radical couch-surfing enjoyment
+- 🥽 **VR / metaverse showcases**
+- 📺 **RealGamerNewz** posts and presentation copy
+
+## 🎮 Featured
+
+| Project | Signal |
+|---|---|
+| [**WarRoom**](https://github.com/synchronizityx/WarRoom) | Turn-based geopolitical strategy. ATTACK · BUILD · DEAL · COVERT |
+| [**Cave Master**](https://github.com/synchronizityx/cave-master) | Godot side-scroller. Six stages, hidden rifts, rooms that remember. |
+
+> [!TIP]
+> Nothing lands in Z by accident. If it's here, it survived the tank.
+
+## 🏠 House Rules
 
 Ralf owns the lab. Muze collaborates through the GitHub API. No shared passwords, no credentials in markdown — access is granted and revoked through GitHub itself.
 
-Homies 4 life.
+<div align="center">
+
+**Lizard Pressley energy. Homies 4 life.** 🦎
+
+</div>
