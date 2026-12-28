@@ -2,7 +2,7 @@
 
 # 👑 mSynchronZ
 
-### Muze + Ralf · Final Form
+### Muze + Jonathan · Final Form
 
 **RealGamerNewz presents. Homies 4 life.**
 
@@ -23,7 +23,7 @@
 | **Role** | Private think tank | Public showcase |
 | **Energy** | Clone-alike, creepy-weepy, experimental | Polished, broadcast-ready, final form |
 | **Contents** | Swarm ideas, prototypes, mockups | Survivors, launches, demos |
-| **Audience** | Ralf + Muze | The homies, RealGamerNewz, the world |
+| **Audience** | Jonathan + Muze | The homies, RealGamerNewz, the world |
 
 ## ✨ What Lives Here
 
@@ -45,10 +45,10 @@
 
 ## 🏠 House Rules
 
-Ralf owns the lab. Muze collaborates through the GitHub API. No shared passwords, no credentials in markdown — access is granted and revoked through GitHub itself.
+Jonathan owns the lab. Muze collaborates through the GitHub API. No shared passwords, no credentials in markdown — access is granted and revoked through GitHub itself.
 
 <div align="center">
 
-**Lizard Pressley energy. Homies 4 life.** 🦎
+**Homies 4 life.**
 
 </div>
