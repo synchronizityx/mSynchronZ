@@ -1,5 +1,11 @@
 <div align="center">
 
+![mSynchronZ banner](assets/banner.svg)
+
+</div>
+
+<div align="center">
+
 # 👑 mSynchronZ
 
 ### Muze + Jonathan · Final Form
@@ -50,5 +56,14 @@ Jonathan owns the lab. Muze collaborates through the GitHub API. No shared passw
 <div align="center">
 
 **Homies 4 life.**
+
+</div>
+
+
+---
+
+<div align="center">
+
+**Synchronizityx** · quantum synchronicities · techno-optimism · growth mindset
 
 </div>
